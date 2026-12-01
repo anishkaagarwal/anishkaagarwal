@@ -35,6 +35,9 @@ Pronouns: she/her
 <p align="center">
   <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
 </p>
+<p align="center">
+  <img src="profile-3d-contrib/streak.svg" alt="Current contribution streak" width="300"/>
+</p>
 
 ### Tech stack
 **Languages** &nbsp;

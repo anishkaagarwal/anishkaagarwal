@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <style>
+    .num { font: 700 30px 'Segoe UI', Ubuntu, sans-serif; fill: #bf91f3; }
+    .lbl { font: 700 16px 'Segoe UI', Ubuntu, sans-serif; fill: #8a5cf5; }
+    .date { font: 400 13px 'Segoe UI', Ubuntu, sans-serif; fill: #38bdae; }
+  </style>
+  <rect width="300" height="200" rx="6" fill="#1a1b27"/>
+  <circle cx="150" cy="71" r="40" fill="none" stroke="#8a5cf5" stroke-width="5"
+          stroke-dasharray="225 26" stroke-dashoffset="-13" transform="rotate(-90 150 71)"/>
+  <g transform="translate(138 18)" fill="#e9459b">
+    <path d="M12 0c.6 4.3-1.4 6.6-3.4 9C6.6 11.4 4.5 13.8 4.5 17.5 4.5 22 8 25.5 12 25.5s7.5-3.5 7.5-8c0-3-1.5-5.3-3-7.2-.3 1.6-1.2 2.8-2.4 3.4.6-4.3-.4-9.8-2.1-13.7z"/>
+    <path d="M12 23c-2 0-3.5-1.5-3.5-3.4 0-1.9 1.4-3 2.4-4.2.2 1 .8 1.6 1.6 1.9.1-1.2.7-2.4 1.8-3.3.3 1.5 1.2 2.6 1.2 4.2 0 2.4-1.5 4.8-3.5 4.8z" fill="#1a1b27"/>
+  </g>
+  <text class="num" x="150" y="82" text-anchor="middle">8</text>
+  <text class="lbl" x="150" y="146" text-anchor="middle">Current Streak</text>
+  <text class="date" x="150" y="174" text-anchor="middle">Nov 24 - Dec 1</text>
+</svg>

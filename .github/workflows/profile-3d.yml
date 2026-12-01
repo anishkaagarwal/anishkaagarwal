@@ -3,6 +3,7 @@ name: GitHub-Profile-3D-Contrib
 on:
   schedule:
     - cron: "0 18 * * *" # 23:30 IST daily
+    - cron: "30 6 * * *" # 12:00 IST, keeps the streak card current during the day
   workflow_dispatch:
 
 permissions:
@@ -18,11 +19,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Generate streak card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/streak.py profile-3d-contrib/streak.svg
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A .
-          if git commit -m "chore: regenerate 3D contribution graph"; then
+          if git commit -m "chore: regenerate 3D contribution graph and streak card"; then
             git push
           fi
