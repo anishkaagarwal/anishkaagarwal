@@ -20,8 +20,8 @@ Pronouns: she/her
 ### Experience
 | Role | Where | When |
 |---|---|---|
-| Forward Deployed Engineer | CallKaro AI · Client: MG Motors, YesMadam, Spinny, Omaxe | Oct 2026 – Present |
-| Software Development Engineer Intern | [@multyfi](https://github.com/multyfi), Gurgaon | Jun 2026 – Oct 2026 |
+| Forward Deployed Engineer intern | CallKaro AI · Client: MG Motors, YesMadam, Spinny, Omaxe | Oct 2026 – Present |
+| Software Development Engineer intern | [@multyfi](https://github.com/multyfi), Gurgaon | Jun 2026 – Oct 2026 |
 | Technical Intern | Solid State Physics Laboratory, DRDO | Jun 2024 – Aug 2024 |
 
 ### Featured projects
