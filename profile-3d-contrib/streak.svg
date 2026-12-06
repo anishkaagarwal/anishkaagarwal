@@ -11,7 +11,7 @@
     <path d="M12 0c.6 4.3-1.4 6.6-3.4 9C6.6 11.4 4.5 13.8 4.5 17.5 4.5 22 8 25.5 12 25.5s7.5-3.5 7.5-8c0-3-1.5-5.3-3-7.2-.3 1.6-1.2 2.8-2.4 3.4.6-4.3-.4-9.8-2.1-13.7z"/>
     <path d="M12 23c-2 0-3.5-1.5-3.5-3.4 0-1.9 1.4-3 2.4-4.2.2 1 .8 1.6 1.6 1.9.1-1.2.7-2.4 1.8-3.3.3 1.5 1.2 2.6 1.2 4.2 0 2.4-1.5 4.8-3.5 4.8z" fill="#1a1b27"/>
   </g>
-  <text class="num" x="150" y="82" text-anchor="middle">11</text>
+  <text class="num" x="150" y="82" text-anchor="middle">0</text>
   <text class="lbl" x="150" y="146" text-anchor="middle">Current Streak</text>
-  <text class="date" x="150" y="174" text-anchor="middle">Nov 24 - Dec 4</text>
+  <text class="date" x="150" y="174" text-anchor="middle">No active streak</text>
 </svg>
