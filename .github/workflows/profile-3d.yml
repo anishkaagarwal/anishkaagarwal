@@ -20,10 +20,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
       - name: Generate streak card
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-        run: python3 scripts/streak.py profile-3d-contrib/streak.svg
+        uses: anishkaagarwal/streak-card@v1
+        with:
+          output: profile-3d-contrib/streak.svg
       - name: Commit & Push
         run: |
           git config user.name github-actions

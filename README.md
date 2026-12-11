@@ -36,7 +36,7 @@ Pronouns: she/her
   <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
 </p>
 <p align="center">
-  <img src="profile-3d-contrib/streak.svg" alt="Current contribution streak" width="300"/>
+  <a href="https://github.com/anishkaagarwal/streak-card"><img src="profile-3d-contrib/streak.svg" alt="Current contribution streak" width="300"/></a>
 </p>
 
 ### Tech stack
